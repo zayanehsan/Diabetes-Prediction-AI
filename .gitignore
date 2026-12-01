@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+
+Dataset/*.zip
+Processed_Data/*.csv
+Models/*.pkl
+
+Results/EDA/conflicting_label_records.csv
+
+.DS_Store
+Thumbs.db
